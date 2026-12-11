@@ -1,3 +1,4 @@
+# Session 1: BMI Calculator
 import streamlit as st
 
 st.title("💪 BMI Calculator")
